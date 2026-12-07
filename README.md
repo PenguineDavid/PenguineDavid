@@ -1,8 +1,9 @@
 ### Hi, I'm David -- systems and tooling developer based in Australia.
 
-I build compilers, terminal tools, and low-level Windows/Linux utilities.
-Currently developing **Kith**, a statically-typed, event-driven language
-with an embedded ASM backend and an LSP -- written in C++, an operating system programmed entirely in bare metal C, a RTOS to manual control a Nucleo F446RE via USB with a terminal client on windows / linux a bit like non encrypted ssh for a microcontroller, and a mod for computational Redstone.
+I am a tooling and low level developer who hates nothing more then emojis.
+I build compilers, transpilers, terminal tools, kernels, and low-level Windows/Linux utilities.
+Currently developing **Kith** which is a statically typed compiled language the only version I've released is transpired but I have very big plans for the compiled version that will come out soon,
+an operating system programmed entirely in bare metal C called GannetOS that desperately needs some contributors, an RTOS to manual control a Nucleo F446RE via USB with a terminal client on windows / Linux a bit like non encrypted ssh for a microcontroller that travels over a USB.
 
 - Fun fact: I got into programming via making a redstone CPU in Minecraft.
 
