@@ -66,22 +66,9 @@ with an embedded ASM backend and an LSP -- written in C++, an operating system p
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PenguineDavid&theme=github_dark"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PenguineDavid&theme=default"/>
-  <img alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PenguineDavid&theme=default"/>
-</picture>
-
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=PenguineDavid&theme=github_dark"/>
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=PenguineDavid&theme=default"/>
-  <img alt="Top Languages" src="https://github-readme-streak-stats.herokuapp.com/?user=PenguineDavid&theme=default"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PenguineDavid/PenguineDavid/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PenguineDavid/PenguineDavid/output/github-snake.svg" />
-  <img alt="GitHub Snake Animation" src="https://raw.githubusercontent.com/PenguineDavid/PenguineDavid/output/github-snake.svg" />
+  <img alt="streak stats" src="https://github-readme-streak-stats.herokuapp.com/?user=PenguineDavid&theme=default"/>
 </picture>
 
 portfolio: https://penguinedavid.github.io
